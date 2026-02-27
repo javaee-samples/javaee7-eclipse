@@ -1,4 +1,4 @@
-Java EE 7 using Eclipse
+Java EE 7 using Eclipse.
 =======================
 
 Project creation
